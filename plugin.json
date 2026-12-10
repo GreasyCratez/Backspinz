@@ -1,0 +1,28 @@
+{
+  "name": "Backspinz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Bksp",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "BACKSPINZ",
+  "knobs": [
+    { "parameter": 1, "label": "Time" },
+    { "parameter": 5, "label": "Balance" },
+    { "parameter": 2, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 3, "label": "Feedback" },
+    { "parameter": 4, "label": "Offset" },
+    { "parameter": 6, "label": "Filter" }
+  ],
+  "file32": "VST/backspinz-arm32.so",
+  "file64": "VST/backspinz-arm64.so",
+  "description": "Three-voice multidirectional stereo delay: a forward echo, a reverse echo and a reverse octave echo (up, down or both in a four-step sequencer) with TIME, MIX, FEEDBACK, OFFSET (four timing targets), BALANCE, FILTER, vibrato / chorus / tremolo / frequency-shifter modulation, tap tempo, freeze, half speed, ramping / bounce on any knob, the pedal's hidden options and all 16 dip switches, two preset slots. Plus our own level, expression, MPC tempo sync and a BENT page of circuit bends. Knobs sit on the pedal's 0..127 positions.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

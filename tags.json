@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "backspinz",
+  "kind": "effect",
+  "style": "delay",
+  "family": "Delay",
+  "tags": ["reverse", "octave", "stereo", "tempo-sync", "pedal-style", "circuit-bent"],
+  "clap": ["audio-effect", "delay", "reverb", "stereo"],
+  "vst3": "Fx|Delay"
+}
