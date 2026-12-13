@@ -7,7 +7,7 @@ ramp that can ride any knob, the pedal's hidden options and all 16 dip switches,
 BENT page. Modelled on a boutique multidirectional delay pedal (a GreasyCratez recreation: our own code and our own
 art; no brand, logo or text of the original is in the plugin).
 
-- uid `Bksp`, version 0.1.2, effect (stereo in / stereo out), BENT rev GC-62 (prussian-blue board, a boomerang in the copper).
+- uid `Bksp`, version 0.1.3, effect (stereo in / stereo out), BENT rev GC-62 (prussian-blue board, a boomerang in the copper).
 - Needs MPC OS 3.10.1 or later with External Plugin Support on. On the MPC Sample it runs as Knob FX (see below).
 
 ## Controls (the pedal's own layout, three vertical strips)
@@ -100,6 +100,7 @@ Tests: `python tools/build_all.py` (DSP tests, validator 0 errors / 0 warnings, 
 
 ## Changes
 
+* **0.1.3** (2026-12-12): picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 * **0.1.2** (2026-12-10): first public release. The status LEDs glow when on and stay dark when off, so a footswitch's
   state reads at a glance (`tools/led_glow.py`). Skin only: sound, parameters and Q-Links unchanged.
 
