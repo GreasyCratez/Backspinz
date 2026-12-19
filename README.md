@@ -1,5 +1,7 @@
 # Backspinz
 
+![Backspinz](docs/screenshots/backspinz.png)
+
 A three-voice multidirectional stereo delay effect for Akai MPC standalones: a forward echo, a reverse echo and a
 reverse octave echo (up, down, or both in a four-step sequencer), with TIME, MIX, FEEDBACK, OFFSET (four timing
 targets), BALANCE, FILTER, vibrato / chorus / tremolo / frequency-shifter modulation, tap tempo, freeze, half speed, a
