@@ -9,7 +9,7 @@ ramp that can ride any knob, the pedal's hidden options and all 16 dip switches,
 BENT page. Modelled on a boutique multidirectional delay pedal (a GreasyCratez recreation: our own code and our own
 art; no brand, logo or text of the original is in the plugin).
 
-- uid `Bksp`, version 0.1.4, effect (stereo in / stereo out), BENT rev GC-62 (prussian-blue board, a boomerang in the copper).
+- uid `Bksp`, version 0.2.0, effect (stereo in / stereo out), BENT rev GC-62 (prussian-blue board, a boomerang in the copper).
 - Needs MPC OS 3.10.1 or later with External Plugin Support on. On the MPC Sample it runs as Knob FX (see below).
 
 ## Controls (the pedal's own layout, three vertical strips)
@@ -89,19 +89,22 @@ A white satin enclosure, six knobs with a white cap, black line pointer and knur
 balance ring, three chrome toggles in black bezels, and a Bauhaus collage (mustard block, red and black bars, stripe
 blocks, small squares) printed over the lower half, muted a touch. Our spin: the red blob is a record caught
 mid-backspin with a counter-clockwise arrow, and the wordmark is "Back / spin + Z" in a geometric rounded sans, with the
-crate mark and GREASYCRATEZ where the maker's mark sits. The balance ring's words (REV OCT, REV, FWD, ALL) are
+Greasy.wtf mark where the maker's mark sits. The balance ring's words (REV OCT, REV, FWD, ALL) are
 upright 14 px letters outside the ring, and every on / off pill button (FREEZE, HALF, EXP ON, MPC SYNC, FREE / MPC)
 has a lamp at its left end that glows red while it is on. HIDDEN is a graphite panel in the same palette; DIPS, MIDI and
 BENT follow the family. The real face's soft shaded red blob, the Z / C coin and several small shapes are drawn more simply (see `docs/DESIGN.md`).
 
 ## Status
 
-Tested on the MPC Key 61 (MPC OS 3.11.0.12), 2026-12-20. The Key 61 ran this same build under the version number 0.1.3, before the bump to 0.1.4 (0.1.4 changes only the BENT page's logo).
+0.2.0 (the 3D look) tested on the MPC Key 61 (MPC OS 3.11.0.12), 2026-12-22. Not tested on a 64-bit MPC or on the MPC Sample.
 
-Tests: `python tools/build_all.py` (DSP tests, validator 0 errors / 0 warnings, native + arm32 + arm64, host_sim PASS 20 / 0 / 0).
+0.1.4 tested on the MPC Key 61 (MPC OS 3.11.0.12), 2026-12-20. The Key 61 ran this same build under the version number 0.1.3, before the bump to 0.1.4 (0.1.4 changes only the BENT page's logo).
+
+Tests: `python tools/build_all.py` (DSP tests, validator 0 errors, native + arm32 + arm64, host_sim PASS 20 / 0 / 0).
 
 ## Changes
 
+* **0.2.0** (2026-12-22): the pedal and its hidden options are now two real 3D boxes on a wooden desk, with bigger, clearer words. The chosen toggle position lights up and can be touched. Every control is where it was. Sound, parameters, Q-Links unchanged.
 * **0.1.4** (2026-12-20): BENT page: the Greasy.wtf mark replaces the old crate logo. Sound, parameters, Q-Links unchanged.
 * **0.1.3** (2026-12-12): picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 * **0.1.2** (2026-12-10): first public release. The status LEDs glow when on and stay dark when off, so a footswitch's

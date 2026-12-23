@@ -73,9 +73,18 @@ threshold), Crush (bit depth), Patch (Stock / Cross: sides swapped / Invert), Be
 | Collage | mustard block behind DEPTH, red and black bars, stripe blocks, small squares, black / red shapes by the footswitches | the same arrangement, flat shapes, colours muted a touch |
 | Toggles | three chrome toggles in black bezels, legends under, MODULATION bracket | three chrome toggles in black bezels, legends under, MODULATION bracket below |
 | Blob and wordmark | soft red blob under the big wordmark with a coin | a red record disc with groove arcs, mustard label and a counter-clockwise arrow; "Back" / "spin" and a Z in a mustard disc |
-| Maker mark | a small square mark under a yellow band | our crate icon and GREASYCRATEZ, over a black bar |
+| Maker mark | a small square mark under a yellow band | the Greasy.wtf mark on a mustard strip |
 | LEDs, preset toggle, footswitches | three LEDs, a preset toggle, two chrome footswitches | the same; plus our FREEZE and HALF buttons |
 | Hidden half | not on the face | graphite panel in the face's palette, each hidden control where its face twin stands |
+
+## 3D face (0.2.0)
+
+PEDAL / HIDDEN is one baked picture: `tools/face3d.py` (artwork and hardware in flat page positions) goes through
+`tools/stomp3d/` (Blender) into `tools/chassis/`, which `make_skin.py` reads; a normal build needs no Blender. White satin
+box, screen-printed blocks standing a hair proud, a real record (fine grooves, light fanning from the spindle), white
+knobs in knurled metal rings. FREEZE, HALF, EXP ON and MPC SYNC are push keys, each with its own small lamp. The toggles'
+choices are live words: the chosen one sits in a pill and a touch selects it. Order, places and Q-Links are those of 0.1.4.
+The kit's LEDs already glow, so the old `led_glow.py` step is gone from the build. The Greasy.wtf mark replaces the crate.
 
 ## Our spin
 
